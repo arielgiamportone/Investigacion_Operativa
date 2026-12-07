@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de Investigacion_Operativa"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 # 🚀 Investigación Operativa: del Simplex al Machine Learning
 
 Material docente del curso **CONIPE 2025 – Alfabetización en Ciencia de Datos**. Cuenta la evolución de la
